@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://seosan-info.github.io/geumsan/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://seosan-info.github.io/geumsan/guide/</loc>
@@ -37,6 +38,10 @@
   </url>
   <url>
     <loc>https://seosan-info.github.io/geumsan/guide/bus/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://seosan-info.github.io/geumsan/guide/dong/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
